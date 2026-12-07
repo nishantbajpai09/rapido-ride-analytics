@@ -10,6 +10,12 @@ A ride-hailing analytics portfolio project with a dark navy + yellow dashboard i
 - SQL business insights
 - SQLite database persistence
 - 1,500 synthetic sample rides generated on first launch
+  ## 🚀 Live Demo
+
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live%20Dashboard-FFCA28?style=for-the-badge&logo=streamlit&logoColor=black)](https://rapido-ride-analytics-4crjwczi23mbto7vt7fa2k.streamlit.app/)
+
+🌐 **Explore the Dashboard:** 
+https://rapido-ride-analytics-4crjwczi23mbto7vt7fa2k.streamlit.app/
 
 ## Run on macOS
 ```bash
