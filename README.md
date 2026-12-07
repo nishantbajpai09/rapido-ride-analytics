@@ -1,48 +1,24 @@
+# Rapido Ride Analytics — Dark Dashboard Edition
 
-# 🛵 Rapido Ride Analytics Dashboard
+A ride-hailing analytics portfolio project with a dark navy + yellow dashboard inspired by the supplied design reference.
 
-An interactive Data Analytics project designed to analyze ride-booking operations across Bike, Auto and Cab services.
+## Included
+- Dashboard with KPI cards, ride trends, vehicle mix, revenue, customer insights, driver performance and recent ride history
+- Full searchable/filterable ride history with CSV export
+- Vehicle, revenue, customer and driver analytics
+- Booking creation, status updates and deletion of simulated records
+- SQL business insights
+- SQLite database persistence
+- 1,500 synthetic sample rides generated on first launch
 
-The dashboard provides insights into ride performance, revenue generation, vehicle usage, customer behavior, driver performance and cancellation trends.
-
-## 📊 Dashboard Features
-
-- Interactive analytics dashboard
-- Bike, Auto and Cab ride analysis
-- Vehicle model-wise performance
-- Complete ride booking history
-- Revenue and cancellation analysis
-- Customer and driver insights
-- Search and filter functionality
-- Add, Edit and Delete ride bookings
-- SQL-based business insights
-- Download ride history as CSV
-
-## 🛠️ Tech Stack
-
-- Python
-- SQL (SQLite)
-- Streamlit
-- Pandas
-- Plotly
-
-## 🚗 Vehicle Categories
-
-| Category | Example Models |
-|---|---|
-| Bike | Hero Splendor, Honda Shine, Bajaj Pulsar, TVS Apache |
-| Auto | Bajaj RE, Piaggio Ape, Mahindra Alfa |
-| Cab | Swift Dzire, Hyundai Aura, WagonR, Ertiga |
-
-## ⚙️ Installation
-
+## Run on macOS
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
+Open the localhost URL shown in Terminal.
 
-## 📌 Project Purpose
-
-This project demonstrates practical data analytics skills, including data cleaning, business analysis, SQL querying, interactive visualization and dashboard development.
-
-**Note:** This is an independent portfolio project using simulated data. It is not affiliated with Rapido or connected to its official systems.
+## Important
+This is an independent Rapido-style portfolio simulation. It uses generated sample data, not private or official Rapido data, and is not affiliated with Rapido.
